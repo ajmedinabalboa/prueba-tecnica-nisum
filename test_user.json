@@ -1,0 +1,12 @@
+{
+  "name": "Test User",
+  "email": "test@example.cl", 
+  "password": "Test123!",
+  "phones": [
+    {
+      "number": "1234567",
+      "citycode": "1", 
+      "countrycode": "57"
+    }
+  ]
+}

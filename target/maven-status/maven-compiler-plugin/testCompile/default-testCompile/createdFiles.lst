@@ -1,0 +1,6 @@
+com\nisum\exception\EmailAlreadyExistsExceptionTest.class
+com\nisum\service\impl\JwtServiceImplTest.class
+com\nisum\service\impl\UserServiceImplTest.class
+com\nisum\exception\UserNotFoundExceptionTest.class
+com\nisum\mapper\UserMapperTest.class
+com\nisum\controller\GlobalExceptionHandlerTest.class

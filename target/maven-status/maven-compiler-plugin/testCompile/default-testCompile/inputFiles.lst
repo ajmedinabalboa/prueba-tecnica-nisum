@@ -1,0 +1,6 @@
+d:\prueba-tecnica-nisum\src\test\java\com\nisum\service\impl\UserServiceImplTest.java
+d:\prueba-tecnica-nisum\src\test\java\com\nisum\exception\EmailAlreadyExistsExceptionTest.java
+d:\prueba-tecnica-nisum\src\test\java\com\nisum\mapper\UserMapperTest.java
+d:\prueba-tecnica-nisum\src\test\java\com\nisum\service\impl\JwtServiceImplTest.java
+d:\prueba-tecnica-nisum\src\test\java\com\nisum\exception\UserNotFoundExceptionTest.java
+d:\prueba-tecnica-nisum\src\test\java\com\nisum\controller\GlobalExceptionHandlerTest.java
