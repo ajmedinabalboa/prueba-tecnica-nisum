@@ -405,10 +405,3 @@ La API devuelve errores en formato JSON estándar:
 4. Push al branch (`git push origin feature/nueva-funcionalidad`)
 5. Crear Pull Request
 
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
-
----
-
-**Desarrollado con ❤️ para Nisum**
